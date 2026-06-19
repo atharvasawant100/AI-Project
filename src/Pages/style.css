@@ -1,0 +1,10 @@
+.register-left img {
+  display: block;   /* removes inline gap */
+  margin: 0;
+  padding: 0;
+}
+
+.page1, .register-left {
+  margin: 0;
+  padding: 0;
+}
